@@ -1,0 +1,148 @@
+2026-02-01 08:07:11.053 +05:30 [INF] Now listening on: https://localhost:5001
+2026-02-01 08:07:11.118 +05:30 [INF] Now listening on: http://localhost:5000
+2026-02-01 08:07:11.124 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-02-01 08:07:11.127 +05:30 [INF] Hosting environment: Development
+2026-02-01 08:07:11.129 +05:30 [INF] Content root path: C:\Users\BhavaniSrinivas\Desktop\NNET\BackEnd\UserManagementAPI
+2026-02-01 08:07:28.795 +05:30 [INF] Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - null null
+2026-02-01 08:07:29.246 +05:30 [INF] Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - 200 null text/html;charset=utf-8 458.6825ms
+2026-02-01 08:07:29.653 +05:30 [INF] Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - null null
+2026-02-01 08:07:29.939 +05:30 [INF] Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 285.991ms
+2026-02-01 08:08:31.182 +05:30 [INF] Request starting HTTP/2 POST https://localhost:5001/api/Users - application/json 121
+2026-02-01 08:08:31.206 +05:30 [INF] Executing endpoint 'UserManagementAPI.Controllers.UsersController.CreateUser (UserManagementAPI)'
+2026-02-01 08:08:31.265 +05:30 [INF] Route matched with {action = "CreateUser", controller = "Users"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult CreateUser(UserManagementAPI.Models.User) on controller UserManagementAPI.Controllers.UsersController (UserManagementAPI).
+2026-02-01 08:08:31.386 +05:30 [INF] Executing CreatedAtActionResult, writing value of type 'UserManagementAPI.Models.User'.
+2026-02-01 08:08:31.453 +05:30 [INF] Executed action UserManagementAPI.Controllers.UsersController.CreateUser (UserManagementAPI) in 173.4861ms
+2026-02-01 08:08:31.460 +05:30 [INF] Executed endpoint 'UserManagementAPI.Controllers.UsersController.CreateUser (UserManagementAPI)'
+2026-02-01 08:08:31.467 +05:30 [INF] Request finished HTTP/2 POST https://localhost:5001/api/Users - 201 null application/json; charset=utf-8 284.1947ms
+2026-02-01 08:08:53.377 +05:30 [INF] Request starting HTTP/2 GET https://localhost:5001/api/Users - null null
+2026-02-01 08:08:53.382 +05:30 [INF] Executing endpoint 'UserManagementAPI.Controllers.UsersController.GetAllUsers (UserManagementAPI)'
+2026-02-01 08:08:53.393 +05:30 [INF] Route matched with {action = "GetAllUsers", controller = "Users"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetAllUsers() on controller UserManagementAPI.Controllers.UsersController (UserManagementAPI).
+2026-02-01 08:08:53.406 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[UserManagementAPI.Models.User, UserManagementAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-01 08:08:53.413 +05:30 [INF] Executed action UserManagementAPI.Controllers.UsersController.GetAllUsers (UserManagementAPI) in 9.3188ms
+2026-02-01 08:08:53.416 +05:30 [INF] Executed endpoint 'UserManagementAPI.Controllers.UsersController.GetAllUsers (UserManagementAPI)'
+2026-02-01 08:08:53.418 +05:30 [INF] Request finished HTTP/2 GET https://localhost:5001/api/Users - 200 null application/json; charset=utf-8 40.9791ms
+2026-02-01 08:09:13.340 +05:30 [INF] Request starting HTTP/2 POST https://localhost:5001/api/Users - application/json 121
+2026-02-01 08:09:13.381 +05:30 [INF] Executing endpoint 'UserManagementAPI.Controllers.UsersController.CreateUser (UserManagementAPI)'
+2026-02-01 08:09:13.384 +05:30 [INF] Route matched with {action = "CreateUser", controller = "Users"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult CreateUser(UserManagementAPI.Models.User) on controller UserManagementAPI.Controllers.UsersController (UserManagementAPI).
+2026-02-01 08:09:13.395 +05:30 [INF] Executing CreatedAtActionResult, writing value of type 'UserManagementAPI.Models.User'.
+2026-02-01 08:09:13.406 +05:30 [INF] Executed action UserManagementAPI.Controllers.UsersController.CreateUser (UserManagementAPI) in 12.1407ms
+2026-02-01 08:09:13.411 +05:30 [INF] Executed endpoint 'UserManagementAPI.Controllers.UsersController.CreateUser (UserManagementAPI)'
+2026-02-01 08:09:13.414 +05:30 [INF] Request finished HTTP/2 POST https://localhost:5001/api/Users - 201 null application/json; charset=utf-8 74.0479ms
+2026-02-01 08:09:17.644 +05:30 [INF] Request starting HTTP/2 GET https://localhost:5001/api/Users - null null
+2026-02-01 08:09:17.653 +05:30 [INF] Executing endpoint 'UserManagementAPI.Controllers.UsersController.GetAllUsers (UserManagementAPI)'
+2026-02-01 08:09:17.677 +05:30 [INF] Route matched with {action = "GetAllUsers", controller = "Users"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetAllUsers() on controller UserManagementAPI.Controllers.UsersController (UserManagementAPI).
+2026-02-01 08:09:17.687 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[UserManagementAPI.Models.User, UserManagementAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-01 08:09:17.693 +05:30 [INF] Executed action UserManagementAPI.Controllers.UsersController.GetAllUsers (UserManagementAPI) in 5.9866ms
+2026-02-01 08:09:17.697 +05:30 [INF] Executed endpoint 'UserManagementAPI.Controllers.UsersController.GetAllUsers (UserManagementAPI)'
+2026-02-01 08:09:17.707 +05:30 [INF] Request finished HTTP/2 GET https://localhost:5001/api/Users - 200 null application/json; charset=utf-8 62.3991ms
+2026-02-01 08:24:07.580 +05:30 [INF] Application is shutting down...
+2026-02-01 08:24:52.574 +05:30 [INF] Now listening on: https://localhost:5001
+2026-02-01 08:24:52.648 +05:30 [INF] Now listening on: http://localhost:5000
+2026-02-01 08:24:52.654 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-02-01 08:24:52.657 +05:30 [INF] Hosting environment: Development
+2026-02-01 08:24:52.658 +05:30 [INF] Content root path: C:\Users\BhavaniSrinivas\Desktop\NNET\BackEnd\UserManagementAPI
+2026-02-01 08:25:27.593 +05:30 [INF] Request starting HTTP/2 GET https://localhost:5001/api/users - null null
+2026-02-01 08:25:27.704 +05:30 [INF] Executing endpoint 'UserManagementAPI.Controllers.UsersController.GetAllUsers (UserManagementAPI)'
+2026-02-01 08:25:27.759 +05:30 [INF] Route matched with {action = "GetAllUsers", controller = "Users"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetAllUsers() on controller UserManagementAPI.Controllers.UsersController (UserManagementAPI).
+2026-02-01 08:25:27.813 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[UserManagementAPI.Models.User, UserManagementAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-01 08:25:27.980 +05:30 [INF] Executed action UserManagementAPI.Controllers.UsersController.GetAllUsers (UserManagementAPI) in 204.5451ms
+2026-02-01 08:25:28.034 +05:30 [INF] Executed endpoint 'UserManagementAPI.Controllers.UsersController.GetAllUsers (UserManagementAPI)'
+2026-02-01 08:25:28.044 +05:30 [INF] Request finished HTTP/2 GET https://localhost:5001/api/users - 200 null application/json; charset=utf-8 454.673ms
+2026-02-01 08:25:28.275 +05:30 [INF] Request starting HTTP/2 GET https://localhost:5001/favicon.ico - null null
+2026-02-01 08:25:28.340 +05:30 [INF] Request finished HTTP/2 GET https://localhost:5001/favicon.ico - 404 0 null 64.4536ms
+2026-02-01 08:25:28.447 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:5001/favicon.ico, Response status code: 404
+2026-02-01 08:25:38.590 +05:30 [INF] Request starting HTTP/2 GET https://localhost:5001/api/crash - null null
+2026-02-01 08:25:38.605 +05:30 [INF] Request finished HTTP/2 GET https://localhost:5001/api/crash - 404 0 null 15.2118ms
+2026-02-01 08:25:38.617 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:5001/api/crash, Response status code: 404
+2026-02-01 08:26:01.544 +05:30 [INF] Request starting HTTP/2 GET https://localhost:5001/api/users/crash - null null
+2026-02-01 08:26:01.589 +05:30 [INF] Executing endpoint 'UserManagementAPI.Controllers.UsersController.Crash (UserManagementAPI)'
+2026-02-01 08:26:01.639 +05:30 [INF] Route matched with {action = "Crash", controller = "Users"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Crash() on controller UserManagementAPI.Controllers.UsersController (UserManagementAPI).
+2026-02-01 08:26:01.690 +05:30 [INF] Executed action UserManagementAPI.Controllers.UsersController.Crash (UserManagementAPI) in 45.8263ms
+2026-02-01 08:26:01.704 +05:30 [INF] Executed endpoint 'UserManagementAPI.Controllers.UsersController.Crash (UserManagementAPI)'
+2026-02-01 08:26:01.709 +05:30 [ERR] Unhandled exception occurred
+System.Exception: Boom!
+   at UserManagementAPI.Controllers.UsersController.Crash() in C:\Users\BhavaniSrinivas\Desktop\NNET\BackEnd\UserManagementAPI\Controllers\UsersController.cs:line 130
+   at lambda_method4(Closure, Object, Object[])
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.SyncActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeActionMethodAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeNextActionFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Program.<>c.<<<Main>$>b__0_2>d.MoveNext() in C:\Users\BhavaniSrinivas\Desktop\NNET\BackEnd\UserManagementAPI\Program.cs:line 42
+2026-02-01 08:26:01.960 +05:30 [INF] Request finished HTTP/2 GET https://localhost:5001/api/users/crash - 500 null application/json 416.0439ms
+2026-02-01 08:33:20.914 +05:30 [INF] Application is shutting down...
+2026-02-01 08:33:38.052 +05:30 [INF] Now listening on: https://localhost:5001
+2026-02-01 08:33:38.143 +05:30 [INF] Now listening on: http://localhost:5000
+2026-02-01 08:33:38.147 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-02-01 08:33:38.149 +05:30 [INF] Hosting environment: Development
+2026-02-01 08:33:38.150 +05:30 [INF] Content root path: C:\Users\BhavaniSrinivas\Desktop\NNET\BackEnd\UserManagementAPI
+2026-02-01 08:33:50.849 +05:30 [INF] Request starting HTTP/2 GET https://localhost:5001/api/users/crash - null null
+2026-02-01 08:33:51.116 +05:30 [INF] Request finished HTTP/2 GET https://localhost:5001/api/users/crash - 401 null application/json; charset=utf-8 270.7548ms
+2026-02-01 08:33:57.036 +05:30 [INF] Request starting HTTP/2 GET https://localhost:5001/api/users - null null
+2026-02-01 08:33:57.047 +05:30 [INF] Request finished HTTP/2 GET https://localhost:5001/api/users - 401 null application/json; charset=utf-8 10.8297ms
+2026-02-01 08:34:00.234 +05:30 [INF] Request starting HTTP/2 GET https://localhost:5001/api/users - null null
+2026-02-01 08:34:00.257 +05:30 [INF] Request finished HTTP/2 GET https://localhost:5001/api/users - 401 null application/json; charset=utf-8 23.1937ms
+2026-02-01 08:34:04.708 +05:30 [INF] Request starting HTTP/2 GET https://localhost:5001/api/users - null null
+2026-02-01 08:34:04.725 +05:30 [INF] Request finished HTTP/2 GET https://localhost:5001/api/users - 401 null application/json; charset=utf-8 16.5195ms
+2026-02-01 08:35:49.125 +05:30 [INF] Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - null null
+2026-02-01 08:35:49.383 +05:30 [INF] Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - 200 null text/html;charset=utf-8 257.7455ms
+2026-02-01 08:35:49.783 +05:30 [INF] Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - null null
+2026-02-01 08:35:50.074 +05:30 [INF] Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 290.967ms
+2026-02-01 08:36:37.979 +05:30 [INF] Request starting HTTP/2 GET https://localhost:5001/api/Users - null null
+2026-02-01 08:36:37.990 +05:30 [INF] Request finished HTTP/2 GET https://localhost:5001/api/Users - 401 null application/json; charset=utf-8 9.9945ms
+2026-02-01 08:37:09.057 +05:30 [INF] Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - null null
+2026-02-01 08:37:09.076 +05:30 [INF] Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - 200 null text/html;charset=utf-8 18.2552ms
+2026-02-01 08:37:09.305 +05:30 [INF] Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - null null
+2026-02-01 08:37:09.333 +05:30 [INF] Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 28.4416ms
+2026-02-01 08:37:23.178 +05:30 [INF] Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - null null
+2026-02-01 08:37:23.185 +05:30 [INF] Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - 200 null text/html;charset=utf-8 7.2067ms
+2026-02-01 08:37:23.602 +05:30 [INF] Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - null null
+2026-02-01 08:37:23.610 +05:30 [INF] Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 8.5533ms
+2026-02-01 08:38:52.048 +05:30 [INF] Application is shutting down...
+2026-02-01 08:39:08.028 +05:30 [INF] Now listening on: https://localhost:5001
+2026-02-01 08:39:08.105 +05:30 [INF] Now listening on: http://localhost:5000
+2026-02-01 08:39:08.109 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-02-01 08:39:08.112 +05:30 [INF] Hosting environment: Development
+2026-02-01 08:39:08.113 +05:30 [INF] Content root path: C:\Users\BhavaniSrinivas\Desktop\NNET\BackEnd\UserManagementAPI
+2026-02-01 08:39:14.042 +05:30 [INF] Request starting HTTP/2 GET https://localhost:5001/swagger/index.html - null null
+2026-02-01 08:39:14.425 +05:30 [INF] Request finished HTTP/2 GET https://localhost:5001/swagger/index.html - 200 null text/html;charset=utf-8 384.4635ms
+2026-02-01 08:39:14.620 +05:30 [INF] Request starting HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - null null
+2026-02-01 08:39:14.869 +05:30 [INF] Request finished HTTP/2 GET https://localhost:5001/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 246.8683ms
+2026-02-01 08:40:58.456 +05:30 [INF] Request starting HTTP/2 POST https://localhost:5001/api/Users - application/json 132
+2026-02-01 08:40:58.502 +05:30 [INF] Executing endpoint 'UserManagementAPI.Controllers.UsersController.CreateUser (UserManagementAPI)'
+2026-02-01 08:40:58.565 +05:30 [INF] Route matched with {action = "CreateUser", controller = "Users"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult CreateUser(UserManagementAPI.Models.User) on controller UserManagementAPI.Controllers.UsersController (UserManagementAPI).
+2026-02-01 08:40:58.677 +05:30 [INF] Executing CreatedAtActionResult, writing value of type 'UserManagementAPI.Models.User'.
+2026-02-01 08:40:58.751 +05:30 [INF] Executed action UserManagementAPI.Controllers.UsersController.CreateUser (UserManagementAPI) in 171.7549ms
+2026-02-01 08:40:58.755 +05:30 [INF] Executed endpoint 'UserManagementAPI.Controllers.UsersController.CreateUser (UserManagementAPI)'
+2026-02-01 08:40:58.760 +05:30 [INF] Request finished HTTP/2 POST https://localhost:5001/api/Users - 201 null application/json; charset=utf-8 304.0544ms
+2026-02-01 08:41:20.951 +05:30 [INF] Request starting HTTP/2 GET https://localhost:5001/api/Users - null null
+2026-02-01 08:41:20.960 +05:30 [INF] Executing endpoint 'UserManagementAPI.Controllers.UsersController.GetAllUsers (UserManagementAPI)'
+2026-02-01 08:41:20.968 +05:30 [INF] Route matched with {action = "GetAllUsers", controller = "Users"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetAllUsers() on controller UserManagementAPI.Controllers.UsersController (UserManagementAPI).
+2026-02-01 08:41:20.976 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[UserManagementAPI.Models.User, UserManagementAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-01 08:41:20.984 +05:30 [INF] Executed action UserManagementAPI.Controllers.UsersController.GetAllUsers (UserManagementAPI) in 9.5481ms
+2026-02-01 08:41:20.990 +05:30 [INF] Executed endpoint 'UserManagementAPI.Controllers.UsersController.GetAllUsers (UserManagementAPI)'
+2026-02-01 08:41:20.993 +05:30 [INF] Request finished HTTP/2 GET https://localhost:5001/api/Users - 200 null application/json; charset=utf-8 41.7871ms
+2026-02-01 08:41:51.787 +05:30 [INF] Request starting HTTP/2 POST https://localhost:5001/api/Users - application/json 125
+2026-02-01 08:41:51.792 +05:30 [INF] Executing endpoint 'UserManagementAPI.Controllers.UsersController.CreateUser (UserManagementAPI)'
+2026-02-01 08:41:51.798 +05:30 [INF] Route matched with {action = "CreateUser", controller = "Users"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult CreateUser(UserManagementAPI.Models.User) on controller UserManagementAPI.Controllers.UsersController (UserManagementAPI).
+2026-02-01 08:41:51.803 +05:30 [INF] Executing CreatedAtActionResult, writing value of type 'UserManagementAPI.Models.User'.
+2026-02-01 08:41:51.816 +05:30 [INF] Executed action UserManagementAPI.Controllers.UsersController.CreateUser (UserManagementAPI) in 15.1843ms
+2026-02-01 08:41:51.818 +05:30 [INF] Executed endpoint 'UserManagementAPI.Controllers.UsersController.CreateUser (UserManagementAPI)'
+2026-02-01 08:41:51.820 +05:30 [INF] Request finished HTTP/2 POST https://localhost:5001/api/Users - 201 null application/json; charset=utf-8 32.4564ms
+2026-02-01 08:42:01.141 +05:30 [INF] Request starting HTTP/2 GET https://localhost:5001/api/Users - null null
+2026-02-01 08:42:01.144 +05:30 [INF] Executing endpoint 'UserManagementAPI.Controllers.UsersController.GetAllUsers (UserManagementAPI)'
+2026-02-01 08:42:01.146 +05:30 [INF] Route matched with {action = "GetAllUsers", controller = "Users"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult GetAllUsers() on controller UserManagementAPI.Controllers.UsersController (UserManagementAPI).
+2026-02-01 08:42:01.150 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[UserManagementAPI.Models.User, UserManagementAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-02-01 08:42:01.152 +05:30 [INF] Executed action UserManagementAPI.Controllers.UsersController.GetAllUsers (UserManagementAPI) in 2.7465ms
+2026-02-01 08:42:01.160 +05:30 [INF] Executed endpoint 'UserManagementAPI.Controllers.UsersController.GetAllUsers (UserManagementAPI)'
+2026-02-01 08:42:01.162 +05:30 [INF] Request finished HTTP/2 GET https://localhost:5001/api/Users - 200 null application/json; charset=utf-8 21.4955ms
+2026-02-01 08:47:34.846 +05:30 [INF] Application is shutting down...
